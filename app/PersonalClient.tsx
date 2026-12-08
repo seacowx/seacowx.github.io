@@ -1,6 +1,6 @@
 'use client'
 import { AnimatePresence, motion } from 'motion/react'
-import { XIcon } from 'lucide-react'
+import { ArrowUpRight, FileText, XIcon } from 'lucide-react'
 import { useState } from 'react'
 import { Spotlight } from '@/components/ui/spotlight'
 import { Magnetic } from '@/components/ui/magnetic'
@@ -162,6 +162,23 @@ export function PersonalClient({ projects }: Props) {
             worked on Functional Principal Component Analysis and Curve
             Registration with Professor Jane-Ling Wang.
           </p>
+          <div className="mt-6 flex">
+            <a
+              href="/Hainiu-Xu-CV.pdf"
+              className="group relative isolate inline-flex rounded-2xl bg-gradient-to-br from-sky-300 via-indigo-400 to-violet-400 p-px shadow-lg shadow-indigo-500/15 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-500"
+            >
+              <span className="flex items-center gap-3 rounded-[15px] bg-gradient-to-br from-zinc-800 to-zinc-950 px-4 py-3 text-white dark:from-zinc-900 dark:to-zinc-950">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/15 group-hover:bg-indigo-400/20">
+                  <FileText aria-hidden="true" className="h-5 w-5 text-indigo-200" />
+                </span>
+                <span className="flex flex-col items-start">
+                  <span className="text-sm font-semibold">View CV</span>
+                  <span className="text-xs text-zinc-400">Curriculum vitae · PDF</span>
+                </span>
+                <ArrowUpRight aria-hidden="true" className="ml-3 h-5 w-5 text-indigo-200 group-hover:text-white" />
+              </span>
+            </a>
+          </div>
         </div>
       )
     }
